@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RQちゃぱれ</title>
+
+  <link rel="icon" href="./images/favicon.ico">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <header class="app-header">
+    <h1>RQちゃぱれ</h1>
+    <p class="sub">ココフォリア貼り付け用：TXT生成（1行=1コマンド）</p>
+  </header>
+
+  <main class="container">
+
+    <!-- PC名 -->
+    <section class="card">
+      <h2>名前</h2>
+      <div id="pc-name-area">
+        <input id="pcNameInput" type="text" placeholder="キャラクター名">
+        <button id="pcNameBtn">PC名出力</button>
+      </div>
+    </section>
+
+    <!-- 能力値 -->
+    <section class="card">
+      <h2>能力値判定</h2>
+      <div id="ability-area">
+        <input id="strInput" type="number" placeholder="STR">
+        <input id="conInput" type="number" placeholder="CON">
+        <input id="sizInput" type="number" placeholder="SIZ">
+        <input id="dexInput" type="number" placeholder="DEX">
+        <input id="intInput" type="number" placeholder="INT">
+        <input id="powInput" type="number" placeholder="POW">
+        <input id="chaInput" type="number" placeholder="CHA">
+      </div>
+      <button id="abilityAllBtn">能力値判定 出力</button>
+      <button id="resistanceAllBtn">抵抗判定 出力</button>
+    </section>
+
+    <!-- 技能 -->
+    <section class="card">
+      <h2>技能一覧</h2>
+      <div id="skillsList"></div>
+    </section>
+
+    <!-- 追加ダメージ -->
+    <section class="card">
+      <h2>追加ダメージ</h2>
+      <div id="additional-damage-area"></div>
+    </section>
+
+    <!-- 武器 -->
+    <section class="card">
+      <h2>武器</h2>
+      <div id="weapon-category-area"></div>
+      <div id="weapon-select-area"></div>
+      <div id="damage-input-area">
+        <div id="weapon-skill-input-area"></div>
+        <div id="weapon-damage-input-area"></div>
+      </div>
+    </section>
+
+    <!-- パッション -->
+    <section class="card">
+      <h2>パッション</h2>
+      <div id="passion-input-area"></div>
+    </section>
+
+    <!-- ルーン -->
+    <section class="card">
+      <h2>ルーンアフィニティ</h2>
+      <div id="runeaffinity-input-area"></div>
+    </section>
+  <section class="output-panel"></section>
+  <div class="output-footer">
+    
+    <button id="clearBtn" class="btn danger" type="button">完全初期化</button>
+  </div>
+  </section>
+  </main>
+
+<!-- ▼ 下1/3 固定：出力・編集パネル -->
+<section class="output-panel">
+  <div class="output-header">
+    出力・編集（手修正・手編集可）
+    <button id="copyBtn" type="button">全部コピーする</button>
+  </div>
+
+  <textarea id="manualInput"></textarea>
+
+
+</section>
+
+  <footer class="app-footer">
+    <small>Local / Offline friendly (Vanilla JS)</small>
+  </footer>
+
+  <!-- CSV parser -->
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+
+  <!-- App -->
+  <script src="./js/app_state.js"></script>
+  <script src="./js/chat_palette_builder.js"></script>
+
+  <script src="./js/ability_check_controller.js"></script>
+
+  <script src="./js/skills_builder.js"></script>
+  <script src="./js/skills_detail_builder.js"></script>
+  <script src="./js/skills_evaluator.js"></script>
+  <script src="./js/skills_list_ui.js"></script>
+  <script src="./js/skills_roll_output_controller.js"></script>
+
+  <script src="./js/damagebonus_controller.js"></script>
+
+  <script src="./js/passion_loader.js"></script>
+  <script src="./js/passion_ui_controller.js"></script>
+
+  <script src="./js/runeaffinities_loader.js"></script>
+  <script src="./js/runeaffinities_ui_controller.js"></script>
+
+  <script src="./js/weapons_master_model.js"></script>
+  <script src="./js/weapons_master_loader.js"></script>
+  <script src="./js/weapons_skill_loader.js"></script>
+  <script src="./js/weapons_category_controller.js"></script>
+  <script src="./js/weapons_selector_controller.js"></script>
+  <script src="./js/damage_formula_builder.js"></script>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
+<link rel="manifest" href="./manifest.json">

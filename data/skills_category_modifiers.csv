@@ -1,0 +1,8 @@
+No_Skill_Category,EN_Sort,JP_Sort,EN_Skills_CM,JP_Skills_CM
+1,1,1,Agility_Skills_Category_Modifier,運動技能分野修正値
+2,7,2,Stealth_Skills_Category_Modifier,隠密技能分野修正値
+3,2,3,Communiction_Skills_Category_Modifier,交渉技能分野修正値
+4,5,4,Manipulatio_Skills_Category_Modifier,操作技能分野修正値
+5,6,5,Perception_Skills_Category_Modifier,知覚技能分野修正値
+6,3,6,Knowledge_Skills_Category_Modifier,知識技能分野修正値
+7,4,7,Magic_Skills_Category_Modifier,魔術技能分野修正値

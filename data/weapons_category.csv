@@ -1,0 +1,5 @@
+Link_Category,EN_Name,JP_Name
+skills_weapon_melee.csv,Melee,近接武器
+skills_weapon_missile.csv,Missile,発射武器
+skills_weapon_natural.csv,Natural,素手攻撃
+skills_weapon_shield.csv,Sheld,シールド

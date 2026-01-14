@@ -1,0 +1,14 @@
+No_Skill_Category,EN_Sort,JP_Sort,Skill_EN,Skill_JP,Base_Chance
+3,1,3,Act,〈演技〉,5
+3,2,7,Art,〈芸術〉,5
+3,3,9,Bargain,〈商談〉,5
+3,4,12,Charm,〈魅了〉,15
+3,5,10,Dance,〈舞踏〉,10
+3,6,11,Disguise,〈変装〉,5
+3,7,1,Fast_Talk,〈言いくるめ〉,5
+3,8,2,Intimidate,〈威嚇〉,15
+3,9,8,Intrigue,〈策謀〉,5
+3,10,13,Orate,〈雄弁〉,10
+3,11,6,Sing,〈歌唱〉,10
+3,13,4,Speak_Own_Language,〈会話：自国語〉,50
+3,12,5,Speak_Other_Language,〈会話：他国語〉,0

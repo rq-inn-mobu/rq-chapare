@@ -1,0 +1,11 @@
+No_Skill_Category,EN_Sort,JP_Sort,Skill_EN,Skill_JP,Base_Chance
+7,1,9,Meditate,〈瞑想〉,0
+7,2,3,Prepare_Corpse,〈死に化粧〉,10
+7,3,1,Sense_Assassin,〈暗殺者感知〉,0
+7,4,2,Sense_Chaos,〈混沌感知〉,0
+7,5,5,Spirit_Combat,〈精霊戦闘〉,20
+7,6,7,Spirit_Dance,〈精霊の舞い〉,0
+7,7,6,Spirit_Lore,〈精霊知識〉,0
+7,8,4,Spirit_Travel,〈精霊界渡り〉,10
+7,9,8,Understand_Herd_Beast,〈牧獣理解〉,0
+7,10,10,Worship,〈礼拝〉,5

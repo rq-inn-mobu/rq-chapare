@@ -1,0 +1,14 @@
+Weapon_No,No_Skill_Category,EN_Sort,JP_Sort,Skill_EN,Skill_JP,Base_Chace
+1,4,,,Arbalest,〈アーバレスト〉,10
+2,4,8,5,Axe_Throwing,〈斧（投）〉,10
+3,4,1,2,Composite_Bow,〈コンポジットボウ〉,5
+4,4,2,1,Crossbow__All_Types,〈クロスボウ（全種）〉,25
+5,4,7,6,Dagger_Throwing,〈ダガー（投）〉,5
+6,4,,,Elf_Bow,〈エルフボウ〉,5
+7,4,3,3,Javelin,〈ジャベリン〉,10
+8,4,4,,Pole_Lasso,〈ポールラッソ〉,5
+9,4,,,Rock,〈投石〉,15
+10,4,5,7,Self_Bow,〈セルフボウ〉,5
+11,4,6,4,Sling,〈スリング〉,5
+12,4,,,Staff_Sling,〈スタッフスリング〉,10
+13,5,,,Atlatl,〈アトラトル〉,0

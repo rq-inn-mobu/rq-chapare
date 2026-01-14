@@ -1,0 +1,7 @@
+No_Skill_Category,EN_Sort,JP_Sort,Skill_EN,Skill_JP,Base_Chance
+5,1,4,Insight(own_species),〈洞察：自分の種族〉,20
+5,2,5,Insight(other_species),〈洞察：他の種族〉,0
+5,3,1,Listen,〈聞き耳〉,25
+5,4,2,Scan,〈視力〉,25
+5,5,3,Search,〈捜索〉,25
+5,6,6,Track,〈追跡〉,5
